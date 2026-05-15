@@ -1,0 +1,4 @@
+textblob
+boto3
+pandas
+snowflake-connector-python
